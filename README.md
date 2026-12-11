@@ -10,7 +10,7 @@ Ekip: Büşra Ertaş, Gizem Kaya, Meltem Özden, Bengüsu Turan, Yavuz Yalçın
 **Sunum / Presentation:** [PDF](docs/TRANSHEAT_TWIN_Sunum.pdf)
 
 **Tanıtım filmleri / Films:** [Releases → Tanıtım filmleri](https://github.com/gizakin/transheat-twin-kadikoy/releases/tag/v1.0-film)
-— kısa film 1:11 (16:9), tanıtım filmi 3:27 (16:9), teaser 0:30 (9:16). Seslendirme: ElevenLabs (yalnızca ticari olmayan kullanım).
+— kısa film 1:11 (16:9), tanıtım filmi 3:27 (16:9), teaser 0:30 (9:16), İngilizce Instagram Reels/Story tanıtımı 0:45 (9:16) / *English Instagram Reels promo, 0:45*. Seslendirme: ElevenLabs (yalnızca ticari olmayan kullanım).
 
 ---
 

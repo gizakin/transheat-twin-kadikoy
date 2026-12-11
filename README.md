@@ -32,6 +32,14 @@ altında mevcut durum ve proje ile karşılaştırır.
 | Yaya | 24 saatlik talep modeli (İBB yolcu verisi + Şehir Hatları tarifesi), ajan simülasyonu, güneşte geçen süre |
 | Senaryo | Ağaç, yeşil alan, gölgelik, zemin değişimi; mevcut / proje / senaryo karşılaştırması; hazır örnekler |
 | Görselleştirme | 2B/3B harita, yaya gözü (1,7 m), bölünmüş ekran, yüksek çözünürlüklü görsel dışa aktarma |
+| Dil | Türkçe ve İngilizce arayüz; sağ üstteki **TR \| EN** düğmesiyle sayfa yenilenmeden geçiş |
+
+### Dil desteği
+
+Platform **Türkçe ve İngilizce** kullanılabilir. Dil, sağ üstteki **TR | EN** düğmesiyle sayfa yeniden yüklenmeden
+değiştirilir; harita, katmanlar ve senaryo olduğu gibi kalır. Varsayılan dil Türkçedir (tarayıcı dili İngilizceyse ilk
+açılışta İngilizce gelir) ve seçim tarayıcıda saklanır. Göstergeler, hesap açıklamaları, senaryo sonuçları, yardım,
+rapor ve dışa aktarılan görseller seçili dilde üretilir; sayı, tarih ve saat biçimleri de dile uyar.
 
 Platformu ilk açtığınızda ekranı adım adım tanıtan bir tur başlar; istediğiniz zaman haritanın üstündeki
 **Tanıtım turu** düğmesiyle yeniden açabilirsiniz.
@@ -56,6 +64,12 @@ effect together with transport and pedestrian mobility at Kadıköy Square, Ista
 temperature, shadow geometry, live İBB traffic, weather and air-quality data and a 24-hour pedestrian agent simulation,
 and compares interventions such as tree planting, shading and paving changes against the current state and the official
 square design under the same passenger flows. Results are simulations, not measurements.
+
+**Language support:** the platform is fully available in **Turkish and English**. Use the **TR | EN** switch at the top
+right to change the language without reloading the page — the map, layers and scenario stay as they are. Turkish is the
+default (an English-language browser opens it in English on the first visit) and the choice is remembered. Indicators,
+calculation notes, scenario results, help, the report and exported images all follow the selected language, including
+number, date and time formats.
 
 The source code is not public. For code, method or collaboration requests, please send a message on
 [LinkedIn](https://www.linkedin.com/in/gizemakin/).
